@@ -1,0 +1,59 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  color: rgb(252, 245, 245);
+}
+
+body {
+  background-image: url('https://images.unsplash.com/photo-1486184885347-1464b5f10296');
+  background-repeat: no-repeat;
+  background-position: center 70%;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.digital-clock-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100rem;
+  height: 50rem;
+  border: 1px solid black;
+  border-radius: 50px;
+  box-shadow: -10px -10px 35px 25px rgb(87, 83, 83);
+  gap: 40px;
+  background-color: black;
+}
+
+.digital-clock-mode-toggler {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 6.2rem;
+}
+
+button {
+  width: 22rem;
+  font-size: 3.2rem;
+  padding: 5px;
+  background-color: grey;
+  cursor: pointer;
+}
